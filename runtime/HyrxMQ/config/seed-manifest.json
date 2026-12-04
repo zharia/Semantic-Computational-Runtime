@@ -1,8 +1,0 @@
-{
-  "schema_version": "0.1",
-  "project": "hyrx",
-  "purpose": "phase-0-determinism-seed",
-  "seed": 0,
-  "deterministic": true,
-  "status": "seed-only"
-}

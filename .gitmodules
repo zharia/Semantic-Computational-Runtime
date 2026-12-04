@@ -1,4 +1,4 @@
-[submodule "runtime/HyrxMQ/vendor/flare"]
-	path = runtime/HyrxMQ/vendor/flare
-	url = git@github.com:zharia/flare.git
-	branch = v0.10.0
+[submodule "runtime/HyrxMQ"]
+	path = runtime/HyrxMQ
+	url = https://github.com/zharia/HyrxMQ.git
+	branch = main
