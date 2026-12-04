@@ -1,2 +1,0 @@
-# IAC connector dependency
-pika>=1.3,<2
